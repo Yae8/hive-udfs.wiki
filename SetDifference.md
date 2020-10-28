@@ -1,5 +1,3 @@
-# SetDifference | UDF
-
 The function returns a set (arrays) that is the difference between two sets (arrays).
 
 ```sql
