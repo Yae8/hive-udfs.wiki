@@ -1,3 +1,3 @@
 * [[Home]]
   * [[List of UDFs]]
-    * [[SetDifference | UDF]]
+    * [[SetDifference]]
